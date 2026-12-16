@@ -18,7 +18,7 @@
     "url": "https://github.com/girishvalluri192/Namaste_React/issues"
   },
   "homepage": "https://github.com/girishvalluri192/Namaste_React#readme",
-  "dependencies": {
+  "devDependencies": {
     "parcel": "^2.16.4"
   }
 }
