@@ -1,0 +1,24 @@
+{
+  "name": "namaste-react",
+  "version": "1.0.0",
+  "description": "command that i have followed to send the local project into the git repo\r git init\r git status\r git add .\r git commit -M \"\"  \r git status\r git branch -M main\r git remote add origin link\r git remote -v\r git push -u origin main",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/girishvalluri192/Namaste_React.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/girishvalluri192/Namaste_React/issues"
+  },
+  "homepage": "https://github.com/girishvalluri192/Namaste_React#readme",
+  "dependencies": {
+    "parcel": "^2.16.4"
+  }
+}
